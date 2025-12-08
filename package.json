@@ -1,0 +1,32 @@
+{
+  "name": "advent-of-code-boilerplate",
+  "version": "1.0.0",
+  "description": "Boilerplate workspace for advent of code puzzle",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "test": "node --test src/index.test.ts",
+    "test:bun": "bun test src/index.test.ts",
+    "start": "node src/index.ts",
+    "start:bun": "bun src/index.ts",
+    "start:dev": "node --watch src/index.ts",
+    "start:dev:bun": "bun --watch src/index.ts",
+    "init-day": "bun src/scripts/initNewDay/initNewDay.ts",
+    "lint": "biome lint src",
+    "lint:fix": "biome lint --write src",
+    "format": "biome format src",
+    "format:fix": "biome format --write src",
+    "check": "biome check src",
+    "check:fix": "biome check --write src"
+  },
+  "author": "Francesco Maida",
+  "license": "MIT",
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.8",
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  },
+  "volta": {
+    "node": "24.11.1"
+  }
+}
